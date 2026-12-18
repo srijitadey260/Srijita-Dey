@@ -1,7 +1,7 @@
 # Srijita Dey
 
 **BBA Student** | Kolkata, India  
-📧 [srijitadey.26@bhawanipurglobal.edu.in](mailto:srijitadey.26@bhawanipurglobal.edu.in) | 📞 +91-XXXXXXXXXX  
+📧 [srijitadey.26@bhawanipurglobal.edu.in](mailto:srijitadey.26@bhawanipurglobal.edu.in) | 📞 +91-6291258266  
 🔗 [LinkedIn](https://www.linkedin.com/in/srijita-dey-b06876441) | [GitHub](https://github.com/yourusername)
 
 ---
